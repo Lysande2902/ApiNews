@@ -1,0 +1,31 @@
+# Archivo para ignorar archivos y carpetas en Git.
+
+# Dependencias
+# No subir la carpeta de dependencias, se reinstala con `npm install`.
+/node_modules
+
+# Variables de entorno
+# Estos archivos contienen secretos y configuraciones locales. ¡NUNCA SUBIRLOS!
+.env
+.env.*
+
+# Excepción para permitir un archivo de ejemplo que muestre qué variables se necesitan.
+!.env.example
+
+# Logs
+# Ignorar archivos de registro generados por la aplicación o npm/yarn.
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Reportes de pruebas
+/coverage
+
+# Carpetas de configuración de IDEs y editores
+.vscode/
+.idea/
+
+# Archivos generados por el sistema operativo
+.DS_Store
+Thumbs.db
